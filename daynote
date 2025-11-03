@@ -1,0 +1,5 @@
+#!/bin/bash
+
+echo "$(date +"%A, %B %d, %Y")" >>TODO.txt
+
+xdg-open TODO.txt
